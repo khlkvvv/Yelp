@@ -1,0 +1,131 @@
+/* styles.css */
+.navbar {
+  background-color: #333;
+  color: #fff;
+  padding: 3px 20px;
+}
+
+.navbarItems {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.projectName {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.createRestaurantButton {
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+.userProfileDropdown {
+  position: relative;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+.userNameButton {
+  background-color: transparent;
+  color: #eee;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  outline: none;
+}
+
+.dropdownContent {
+  margin-top: 21px;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #333;
+  border-radius: 8px 0 8px 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.dropdownItem {
+  padding: 10px 15px;
+  cursor: pointer;
+  color: #eee;
+  font-weight: bold;
+  margin-right: 55px;
+}
+
+.createRestaurantFormOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.createRestaurantForm {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.input {
+  border: none;
+  background-color: #ddd;
+  margin-bottom: 10px;
+  padding: 8px;
+  font-size: 18px;
+  width: 100%;
+}
+
+.createRestaurantFormButton {
+  background-color: black;
+  color: white;
+  font-size: 18px;
+  padding: 12px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  float: right;
+}
+
+.header {
+  padding: 20px;
+}
+
+.restaurantTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tableHeader {
+  font-weight: bold;
+  text-transform: uppercase;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.restaurantRow {
+  border-bottom: 1px solid #ccc;
+}
+
+.tableData {
+  padding: 10px;
+  text-align: center;
+  font-size: 16px;
+  border: 1px solid #ccc;
+}
